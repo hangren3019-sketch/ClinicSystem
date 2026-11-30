@@ -1,0 +1,22 @@
+# Qt 构建产物
+build/
+debug/
+release/
+*.o
+*.obj
+Makefile
+Makefile.*
+*.pro.user
+*.pro.user.*
+.qmake.stash
+moc_*.cpp
+moc_*.h
+ui_*.h
+qrc_*.cpp
+*.exe
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
